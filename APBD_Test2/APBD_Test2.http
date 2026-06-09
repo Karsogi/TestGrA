@@ -1,0 +1,13 @@
+@APBD_Test2_HostAddress = http://localhost:5159
+
+#if (EnableOpenAPI)
+GET {{APBD_Test2_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+#endif
+
+GET {{APBD_Test2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
